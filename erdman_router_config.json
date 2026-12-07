@@ -20,8 +20,8 @@
   },
   "custom_fields": {
     "cust_text1": {"label": "Hole #", "type": "text", "list": "", "required": "true"},
-    "cust_num1": {"label": "Holes Quantity", "type": "number", "list": "", "required": "false"},
-    "cust_num2": {"label": "Holes Tagged", "type": "number", "list": "", "required": "false"},
+    "cust_num1": {"label": "Holes Accepted", "type": "number", "list": "", "required": "false"},
+    "cust_num2": {"label": "Holes Tagged", "type": "number", "list": "", "required": "true"},
     "cust_num3": {"label": "Holes MRB", "type": "number", "list": "", "required": "false"},
     "cust_num4": {"label": "Holes MISC", "type": "number", "list": "", "required": "false"},
     "cust_num5": {"label": "Holes Total", "type": "number", "list": "", "required": "false"},
