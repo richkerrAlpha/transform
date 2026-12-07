@@ -46,7 +46,7 @@
     {"section": 3, "label": "OP 30 Over Inspect", "type": "Standard Operation", "visible": "false", "machine_number": "false", "sub_type": ""},
     {"section": 4, "label": "4518 Shipping", "type": "4518-Shipping", "visible": "true", "machine_number": "false", "sub_type": ""},
     {"section": 5, "label": "Tip Hole Repair Standard", "type": "Tip Hole Repair-Standard Operation", "visible": "true", "machine_number": "false", "sub_type": ""},
-    {"section": 6, "label": "Shipping Tip Hole", "type": "Tip Hole Repair-Shipping", "visible": "false", "machine_number": "false", "sub_type": ""},
+    {"section": 6, "label": "Shipping Tip Hole", "type": "Tip Hole Repair-Shipping", "visible": "true", "machine_number": "false", "sub_type": ""},
     {"section": 7, "label": "", "type": "Standard Operation", "visible": "false", "machine_number": "false", "sub_type": ""},
     {"section": 8, "label": "", "type": "Standard Operation", "visible": "false", "machine_number": "false", "sub_type": ""},
     {"section": 9, "label": "", "type": "Standard Operation", "visible": "false", "machine_number": "false", "sub_type": ""},
