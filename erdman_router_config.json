@@ -2172,7 +2172,7 @@
     {"section": 5, "label": "OP 30 INSPECTION", "type": "Standard Operation", "visible": "true", "machine_number": "false", "sub_type": ""},
     {"section": 6, "label": "OP 35 EDM SHROIL FIRST PIECE INSPECTION", "type": "First Piece Inspection", "visible": "true", "machine_number": "false", "sub_type": ""},
     {"section": 7, "label": "OP 40 CLEANING", "type": "Standard Operation", "visible": "true", "machine_number": "false", "sub_type": ""},
-    {"section": 8, "label": "OP 57 FINAL INSPECTION", "type": "Over Inspection", "visible": "true", "machine_number": "false", "sub_type": ""},
+    {"section": 8, "label": "OP 57 OVER INSPECTION", "type": "Over Inspection", "visible": "true", "machine_number": "false", "sub_type": ""},
     {"section": 9, "label": "OP 60 SHIPPING", "type": "Shipping-Standard Operation", "visible": "true", "machine_number": "false", "sub_type": ""},
     {"section": 10, "label": "", "type": "Standard Operation", "visible": "false", "machine_number": "false", "sub_type": ""},
     {"section": 11, "label": "", "type": "Standard Operation", "visible": "false", "machine_number": "false", "sub_type": ""},
